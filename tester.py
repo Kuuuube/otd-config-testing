@@ -32,7 +32,7 @@ for tablet_info in tablet_infos:
     for config in configs:
         for config_identifier in config["DigitizerIdentifiers"]:
             found_identifier_match = False
-            for diag_device in diag_devices:
+            for diag_device in tablet_info["diag"]:
                 if config_identifier["VendorID"] == diag_device["VendorID"] and config_identifier["ProductID"] == diag_device["ProductID"] and config_identifier["InputReportLength"] == diag_device["InputReportLength"] and config_identifier["OutputReportLength"] == diag_device["OutputReportLength"]:
                     config_tablet_name = config["Name"].replace("XP-Pen ", "")
                     expected_match = tablet_info["variant"]
