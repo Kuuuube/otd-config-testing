@@ -1,0 +1,3021 @@
+{
+  "App Version": "OpenTabletDriver v0.6.7",
+  "Build Date": "4/25/2026",
+  "Operating System": {
+    "Name": "Win32NT",
+    "Version": "10.0.19045.0",
+    "Attributes": {
+      "ServicePack": ""
+    }
+  },
+  "Environment Variables": {
+    "USER": null,
+    "TEMP": "C:\\Users\\User\\AppData\\Local\\Temp",
+    "TMP": "C:\\Users\\User\\AppData\\Local\\Temp",
+    "TMPDIR": null,
+    "USERPROFILE": "C:\\Users\\User"
+  },
+  "HID Devices": [
+    {
+      "DevicePath": "\\\\?\\hid#atml1000&col02#5&a9b3b99&0&0001#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "Manufacturer": "Microsoft",
+      "ProductName": "HIDI2C Device",
+      "SerialNumber": "9999",
+      "FriendlyName": "HIDI2C Device",
+      "VendorID": 1003,
+      "ProductID": 35420,
+      "InputReportLength": 18,
+      "OutputReportLength": 0,
+      "FeatureReportLength": 257,
+      "CanOpen": false,
+      "DeviceAttributes": {
+        "HID_REPORTS": "01:000D:0004"
+      }
+    },
+    {
+      "DevicePath": "\\\\?\\hid#synhidmini&col01#1&b12c6d1&1&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "Manufacturer": "Synaptics Inc.",
+      "ProductName": "HID Miniport Device",
+      "SerialNumber": "00000000",
+      "FriendlyName": "HID Miniport Device",
+      "VendorID": 1739,
+      "ProductID": 15,
+      "InputReportLength": 4,
+      "OutputReportLength": 0,
+      "FeatureReportLength": 0,
+      "CanOpen": false,
+      "DeviceAttributes": {
+        "HID_REPORTS": "02:0001:0002"
+      }
+    },
+    {
+      "DevicePath": "\\\\?\\hid#vid_28bd&pid_0902&mi_01#7&1b5186be&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "Manufacturer": "XPPen",
+      "ProductName": "Deco 01 V2",
+      "SerialNumber": "",
+      "FriendlyName": "Deco 01 V2",
+      "VendorID": 10429,
+      "ProductID": 2306,
+      "InputReportLength": 10,
+      "OutputReportLength": 0,
+      "FeatureReportLength": 0,
+      "CanOpen": false,
+      "DeviceAttributes": {
+        "USB_INTERFACE_NUMBER": "1",
+        "HID_REPORTS": "07:000D:0002"
+      }
+    },
+    {
+      "DevicePath": "\\\\?\\hid#vid_28bd&pid_0902&mi_00&col02#7&33151303&0&0001#{4d1e55b2-f16f-11cf-88cb-001111000030}\\kbd",
+      "Manufacturer": "XPPen",
+      "ProductName": "Deco 01 V2",
+      "SerialNumber": "",
+      "FriendlyName": "Deco 01 V2",
+      "VendorID": 10429,
+      "ProductID": 2306,
+      "InputReportLength": 8,
+      "OutputReportLength": 0,
+      "FeatureReportLength": 0,
+      "CanOpen": false,
+      "DeviceAttributes": {
+        "USB_INTERFACE_NUMBER": "0",
+        "HID_REPORTS": "06:0001:0006"
+      }
+    },
+    {
+      "DevicePath": "\\\\?\\hid#vid_28bd&pid_0902&mi_00&col01#7&33151303&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "Manufacturer": "XPPen",
+      "ProductName": "Deco 01 V2",
+      "SerialNumber": "",
+      "FriendlyName": "Deco 01 V2",
+      "VendorID": 10429,
+      "ProductID": 2306,
+      "InputReportLength": 8,
+      "OutputReportLength": 0,
+      "FeatureReportLength": 0,
+      "CanOpen": false,
+      "DeviceAttributes": {
+        "USB_INTERFACE_NUMBER": "0",
+        "HID_REPORTS": "09:0001:0002"
+      }
+    },
+    {
+      "DevicePath": "\\\\?\\hid#vid_1a2c&pid_4094&mi_01&col02#7&2c47db7c&0&0001#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "Manufacturer": "SEMICO",
+      "ProductName": "USB Keyboard",
+      "SerialNumber": "",
+      "FriendlyName": "USB Keyboard",
+      "VendorID": 6700,
+      "ProductID": 16532,
+      "InputReportLength": 2,
+      "OutputReportLength": 0,
+      "FeatureReportLength": 0,
+      "CanOpen": true,
+      "DeviceAttributes": {
+        "USB_INTERFACE_NUMBER": "1",
+        "HID_REPORTS": "02:0001:0080"
+      }
+    },
+    {
+      "DevicePath": "\\\\?\\hid#vid_1a2c&pid_4094&mi_01&col01#7&2c47db7c&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "Manufacturer": "SEMICO",
+      "ProductName": "USB Keyboard",
+      "SerialNumber": "",
+      "FriendlyName": "USB Keyboard",
+      "VendorID": 6700,
+      "ProductID": 16532,
+      "InputReportLength": 3,
+      "OutputReportLength": 0,
+      "FeatureReportLength": 0,
+      "CanOpen": true,
+      "DeviceAttributes": {
+        "USB_INTERFACE_NUMBER": "1",
+        "HID_REPORTS": "01:000C:0001"
+      }
+    },
+    {
+      "DevicePath": "\\\\?\\hid#synhidmini&col02#1&b12c6d1&1&0001#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "Manufacturer": "Synaptics Inc.",
+      "ProductName": "HID Miniport Device",
+      "SerialNumber": "00000000",
+      "FriendlyName": "HID Miniport Device",
+      "VendorID": 1739,
+      "ProductID": 15,
+      "InputReportLength": 25,
+      "OutputReportLength": 0,
+      "FeatureReportLength": 257,
+      "CanOpen": false,
+      "DeviceAttributes": {
+        "HID_REPORTS_NON_RECONSTRUCTABLE": "true"
+      }
+    },
+    {
+      "DevicePath": "\\\\?\\hid#synhidmini&col04#1&b12c6d1&1&0003#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "Manufacturer": "Synaptics Inc.",
+      "ProductName": "HID Miniport Device",
+      "SerialNumber": "00000000",
+      "FriendlyName": "HID Miniport Device",
+      "VendorID": 1739,
+      "ProductID": 15,
+      "InputReportLength": 62,
+      "OutputReportLength": 64,
+      "FeatureReportLength": 2,
+      "CanOpen": true,
+      "DeviceAttributes": {
+        "HID_REPORTS": "0B:FF00:0001, 0C:FF00:0001, DB:FF00:0001"
+      }
+    },
+    {
+      "DevicePath": "\\\\?\\hid#atml1000&col01#5&a9b3b99&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "Manufacturer": "Microsoft",
+      "ProductName": "HIDI2C Device",
+      "SerialNumber": "9999",
+      "FriendlyName": "HIDI2C Device",
+      "VendorID": 1003,
+      "ProductID": 35420,
+      "InputReportLength": 18,
+      "OutputReportLength": 18,
+      "FeatureReportLength": 0,
+      "CanOpen": true,
+      "DeviceAttributes": {
+        "HID_REPORTS": "06:FF00:0001"
+      }
+    },
+    {
+      "DevicePath": "\\\\?\\hid#hpq6001#3&1f700816&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "Manufacturer": "Unknown Manufacturer",
+      "ProductName": "Unknown Product Name",
+      "SerialNumber": "",
+      "FriendlyName": "Unknown Product Name",
+      "VendorID": 1,
+      "ProductID": 1,
+      "InputReportLength": 2,
+      "OutputReportLength": 2,
+      "FeatureReportLength": 0,
+      "CanOpen": true,
+      "DeviceAttributes": {
+        "HID_REPORTS": "01:0001:000C"
+      }
+    },
+    {
+      "DevicePath": "\\\\?\\hid#vid_28bd&pid_0902&mi_02#7&38dfa79&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "Manufacturer": "XPPen",
+      "ProductName": "Deco 01 V2",
+      "SerialNumber": "",
+      "FriendlyName": "Deco 01 V2",
+      "VendorID": 10429,
+      "ProductID": 2306,
+      "InputReportLength": 12,
+      "OutputReportLength": 14,
+      "FeatureReportLength": 0,
+      "CanOpen": true,
+      "DeviceAttributes": {
+        "USB_INTERFACE_NUMBER": "2",
+        "HID_REPORTS": "02:FF0A:0001"
+      }
+    },
+    {
+      "DevicePath": "\\\\?\\hid#synhidmini&col03#1&b12c6d1&1&0002#{4d1e55b2-f16f-11cf-88cb-001111000030}",
+      "Manufacturer": "Synaptics Inc.",
+      "ProductName": "HID Miniport Device",
+      "SerialNumber": "00000000",
+      "FriendlyName": "HID Miniport Device",
+      "VendorID": 1739,
+      "ProductID": 15,
+      "InputReportLength": 0,
+      "OutputReportLength": 0,
+      "FeatureReportLength": 2,
+      "CanOpen": true,
+      "DeviceAttributes": {
+        "HID_REPORTS": ""
+      }
+    },
+    {
+      "DevicePath": "\\\\?\\hid#vid_1a2c&pid_4094&mi_00#7&8709dba&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}\\kbd",
+      "Manufacturer": "SEMICO",
+      "ProductName": "USB Keyboard",
+      "SerialNumber": "",
+      "FriendlyName": "USB Keyboard",
+      "VendorID": 6700,
+      "ProductID": 16532,
+      "InputReportLength": 9,
+      "OutputReportLength": 2,
+      "FeatureReportLength": 0,
+      "CanOpen": false,
+      "DeviceAttributes": {
+        "USB_INTERFACE_NUMBER": "0",
+        "HID_REPORTS": "00:0001:0006"
+      }
+    }
+  ],
+  "Console Log": [
+    {
+      "Time": "2026-05-05T08:40:43.1377276+06:30",
+      "Group": "Detect",
+      "Message": "'XP-Pen' driver is detected. Processes found: [XPPenTablet: C:\\Program Files\\XPPen\\XPPenTablet.exe]. If any problems arise, visit 'https://opentabletdriver.net/Wiki/FAQ/Windows'.",
+      "StackTrace": null,
+      "Level": 2,
+      "Notification": true
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1484937+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablets...",
+      "StackTrace": null,
+      "Level": 1,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1788901+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Acepen AP1060'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1808977+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Acepen AP906'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1815625+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Adesso Cybertablet K8'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.181934+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Artisul A1201'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1820459+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Artisul AP604'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1821557+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Artisul D16 Pro'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1823053+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Artisul D22S'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1824282+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Artisul M0610 Pro'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1825539+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Bosto BT-12HD'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1826526+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'FlooGoo FMA100'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1828365+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon 1060 Pro'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1830334+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon GM116HD'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1831938+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon GM156HD'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1832899+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon M106K Pro'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1834613+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon M106K'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1835484+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon M10K Pro'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1837757+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon M10K'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1838798+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon M1220'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1839888+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon M1230'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1847836+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon M5'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1853611+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon M6'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1855498+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon M7'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1859252+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon M8 (Variant 2)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1888014+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon M8'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1889782+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon PD1161'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1898844+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon PD1320'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1900021+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon PD156 Pro'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1900961+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon PD1560'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1903811+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon PD1561'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1904746+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon PD2200'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1905744+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon S56K'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1906648+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon S620'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1908049+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon S630'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1909067+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Gaomon S830'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.191058+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Genius G-Pen 560'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1911817+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Genius G-Pen F509'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1912718+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Genius i405x'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1914148+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Genius i608x'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1915013+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion 1060 Plus'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1915811+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion 420'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1916882+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion G10T'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1917821+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion G930L'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1918674+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion GC610'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1919913+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion GT-156HD V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1920747+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion GT-191 V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1921566+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion GT-220 V2 (2048)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1922662+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion GT-220 V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1924449+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion GT-221 Pro'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1926368+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion GT-221'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.192722+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion H1060P'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1928438+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion H1061P'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1929247+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion H1161'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1930302+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion H320M'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.193122+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion H420'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1932179+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion H420X'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.193854+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion H430P'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1939822+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion H580X'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1955696+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion H610 Pro V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1957271+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion H610 Pro V3'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1958451+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion H610 Pro'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1959571+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion H610X'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1961005+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion H640P'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.196314+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion H641P'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1964284+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion H642'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1965276+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion H690'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1966383+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion H950P'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1969187+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion H951P'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1970303+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion HC16 (Variant 2)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1971339+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion HC16'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1972291+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion HS610'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1973444+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion HS611'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1974503+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion HS64'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1975606+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion HS95'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1976507+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas 12'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1977473+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas 13 (Gen 3)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1978415+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas 13'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.197948+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas 16 (2021)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1980713+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas 16 (Gen 3)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.198159+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas 16'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1982409+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas 20'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1983515+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas 22 Plus'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1984426+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas 22'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1985388+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas 24 Plus'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1986265+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas 24'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.1987501+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas Pro 12'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2001911+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas Pro 13 (2.5k)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2003126+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas Pro 13'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2005512+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas Pro 16 (2.5k)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2006584+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas Pro 16 (4k)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2007701+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas Pro 16 Plus (4k)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2012069+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas Pro 16 V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2013537+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas Pro 16'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2014588+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas Pro 19 (4K)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2015627+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas Pro 20'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2030262+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas Pro 22 (2019)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2032446+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas Pro 24 (4K)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2033682+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas Pro 24 (Gen 3)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2034948+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas Pro 24'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.203607+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Kamvas Pro 27'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2037204+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion L310'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2038236+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion L610'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.203921+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion New 1060 Plus (2048)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2040184+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion New 1060 Plus'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2041223+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Note X10'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2042153+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Q11K V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2042992+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Q11K'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2044569+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Q620M'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2045376+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion Q630M'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2046454+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion RDS-160'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2047276+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion RDS-220'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2048073+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion RTE-100'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2048955+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion RTM-500'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2049926+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion RTP-700'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2050909+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion WH1409 V2 (Variant 2)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2051795+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion WH1409 V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2052644+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Huion WH1409'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2055506+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'KENTING K5540'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2056466+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'LetSketch WP9620C'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2057368+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'LifeTec LT9570'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2060154+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Monoprice 10594'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2061557+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Monoprice MP1060-HA60'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2062528+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Parblo A609'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2063674+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Parblo A610 Pro (Variant 2)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2064648+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Parblo A610 Pro'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2065571+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Parblo A610'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2066598+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Parblo A640 V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2068355+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Parblo A640'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2069914+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Parblo Intangbo M'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2073967+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Parblo Intangbo S'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2075074+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Parblo Intangbo SW'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2076366+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Parblo Ninos M'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2077356+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Parblo Ninos N4'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2080288+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Parblo Ninos N7'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.208465+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Parblo Ninos N7B'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2088329+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Parblo Ninos S'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2096783+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'RobotPen T9A'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2100304+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Trust Flex Design Tablet'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2105338+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Turcom TS-6580'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2109956+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'UC-Logic 1060N'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2113465+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'UC-Logic PF1209'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2117302+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'UC-Logic TWMNA62'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2121119+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'UGEE M708 V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2124959+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'UGEE M708 V3'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2129092+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'UGEE M708'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2132325+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'UGEE M808'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2139265+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'UGEE M908'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.214198+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'UGEE S1060'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.214313+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'UGEE S640'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.214661+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'UGEE U1200'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2147535+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'UGEE U1600'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2149412+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'UGEE UE16'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2151099+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'VEIKK A15 Pro'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2154632+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'VEIKK A15 V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.215585+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'VEIKK A15'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2156841+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'VEIKK A30 V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2158387+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'VEIKK A30'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2159851+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'VEIKK A50 (Variant 2)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2165941+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'VEIKK A50'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2168116+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'VEIKK S640 V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2169417+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'VEIKK S640'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2171254+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'VEIKK VK1060'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2173029+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'VEIKK VK1060PRO'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2177648+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'VEIKK VK1200'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.217893+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'VEIKK VK2200PRO'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2179902+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'VEIKK VK430 V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2180901+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'VEIKK VK430'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.218188+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'VEIKK VK640'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2182945+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'VEIKK Voila (VO1060)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2184392+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'ViewSonic Woodpad PF0730'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2185843+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'ViewSonic Woodpad PF1030'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2186894+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTC-4110WL'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2188368+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTC-6110WL'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2189614+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTE-430'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2190545+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTE-440'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2191647+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTE-450'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2192524+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTE-460'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2193935+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTE-630'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2194954+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTE-640'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2196227+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTE-650'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2197271+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTE-660'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2198294+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTF-430'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2199306+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTH-300'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2200247+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTH-301'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2201152+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTH-460'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2202543+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTH-461'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2205305+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTH-470'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2206381+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTH-480'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.220848+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTH-490'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2211203+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTH-661'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2212588+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTH-670'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2213906+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTH-680'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2216074+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTH-690'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2217743+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTL-4100'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2220717+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTL-4100WL'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2223222+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTL-460'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.222445+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTL-470'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2225484+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTL-471'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2228312+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTL-472'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2229268+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTL-480'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2230878+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTL-490'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2234887+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTL-6100'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2238077+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTL-6100WL'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2240233+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTL-671'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2241234+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTL-672'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2242292+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTL-680'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2243245+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom CTL-690'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2244717+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom DTC-121'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2245695+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom DTC-133'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.224691+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom DTH-1320'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2248461+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom Movink 13 (DTH-135)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2250165+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom Cintiq 22HD Touch (DTH-2200)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.225195+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom Cintiq Pro 22 (DTH-227)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2254529+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom Cintiq Pro 27 (DTH-271)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2335721+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom Cintiq 13HD (DTK-1300)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2341208+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom Cintiq 16 (DTK-1660)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.234484+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom Cintiq 21UX (DTK-2100)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2345966+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom Cintiq 22HD (DTK-2200)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2347717+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom Cintiq 12WX (DTZ-1200W)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2349136+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom Cintiq 21UX (DTZ-2100)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2350678+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom ET-0405-U'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2352281+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom ET-0405A-U'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2353668+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom FT-0405-U'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2355041+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom GD-0405-U'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2357615+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom GD-0608-U'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2361324+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom GD-0912-U'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2364917+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom GD-1212-U'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2368165+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom GD-1218-U'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2371705+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom MTE-450'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2372699+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom Cintiq 18SX (PL-800-U)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2375537+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTH-450'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2376534+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTH-451'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2377689+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTH-460'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2380255+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTH-650'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2381456+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTH-651'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2385044+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTH-660'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2389097+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTH-850'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2390138+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTH-851'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2391089+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTH-860'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2392061+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTK-1240'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2393015+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTK-440'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2394536+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTK-450'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2395772+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTK-470'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.239674+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTK-540WL'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2399709+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTK-640'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2400634+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTK-650'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2401609+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTK-670'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2402678+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTK-840'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2403741+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTK-870'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2405548+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTU-600U'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2407223+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTZ-1230'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2410199+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTZ-1231W'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.241145+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTZ-430'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.241248+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTZ-431W'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2414388+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTZ-630'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2416009+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTZ-631W'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2417782+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom PTZ-930'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2419375+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom XD-0405-U'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2420757+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom XD-0608-U'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2421943+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom XD-0912-U'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2423681+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom XD-1212-U'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2428213+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Wacom XD-1218-U'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2430227+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'Waltop Slim Tablet 5.8\"'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2433586+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XenceLabs Pen Tablet Medium'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2435945+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XenceLabs Pen Tablet Small'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2438201+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XENX P1-640'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2439723+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XENX P3-1060'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2440968+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XENX X1-640'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2443537+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XOPPOX D161'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2445087+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 10 (2nd Gen)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.244669+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 10S'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2448178+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 12 (2nd Gen)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.244973+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 12 Pro'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2450985+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 12'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2452259+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 13 (2nd Gen)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2454661+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 13.3 Pro V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2455629+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 13.3 Pro'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2459065+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 13.3'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2462146+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 15.6 Pro V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.246319+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 15.6 Pro'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2466093+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 15.6'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2467055+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 16 (2nd Gen)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2467995+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 16 Pro'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2469236+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 16'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2470524+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 22 (2nd Gen)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2472159+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 22HD'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.247592+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 22R Pro'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2480434+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 24 Pro'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2482822+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist 24'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2491216+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist Pro 14 (Gen2)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2505893+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist Pro 16 (Gen2)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2511744+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist Pro 16TP'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2515891+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist Pro 19 (Gen2)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2517544+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist Pro 22 (Gen2)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2518675+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Artist Pro 24 (Gen2)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2519628+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco Fun L (CT1060)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2521342+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco Fun XS (CT430)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2523345+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco Fun S (CT640)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2524695+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco 01 V2 (Variant 2)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2835202+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco 01 V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.283714+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco 01 V3 (Variant 2)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.283826+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco 01 V3'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.284075+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco 01'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.284288+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco 02'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2844604+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco 03'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2845645+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco 640 (IT640)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2847196+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco L'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2849987+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco LW'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2851103+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco M'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.285224+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco mini4'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2853261+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco mini7 V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2855493+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco mini7'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2860985+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco mini7W V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2862041+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco MW'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2863637+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco Pro LW Gen2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2865286+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco Pro Medium'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2867371+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco Pro MW Gen2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2870298+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco Pro MW'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2871471+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco Pro Small'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2872475+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco Pro SW'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2873539+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Deco Pro XLW Gen2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2874514+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Innovator 16'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2875471+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Star 02'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2876997+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Star 03 Pro'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2878369+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Star 03 V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2880248+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Star 03'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2881875+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Star 05 V3'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2883018+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Star 06'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2884558+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Star 06C'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2886276+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Star G430'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.28883+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Star G430S V2'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2889241+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Star G430S'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2892778+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Star G540 Pro'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2894675+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Star G540'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2895636+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Star G640 (Variant 2)'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2896548+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Star G640'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2897488+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Star G640S'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2898618+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Star G960'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2899603+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Star G960S Plus'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2900652+06:30",
+      "Group": "Detect",
+      "Message": "Searching for tablet 'XP-Pen Star G960S'",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2916706+06:30",
+      "Group": "Detect",
+      "Message": "No tablets were detected.",
+      "StackTrace": null,
+      "Level": 1,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.2975148+06:30",
+      "Group": "Settings",
+      "Message": "Using OpenTabletDriver application data directory: C:\\Users\\User\\AppData\\Local\\OpenTabletDriver",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:43.4422268+06:30",
+      "Group": "IPC",
+      "Message": "Connected to a client.",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:48.9877886+06:30",
+      "Group": "Display",
+      "Message": "DPI Awareness enabled",
+      "StackTrace": null,
+      "Level": 0,
+      "Notification": false
+    },
+    {
+      "Time": "2026-05-05T08:40:49.3506183+06:30",
+      "Group": "Settings",
+      "Message": "Presets have been refreshed. Loaded 0 presets.",
+      "StackTrace": null,
+      "Level": 1,
+      "Notification": false
+    }
+  ]
+}
