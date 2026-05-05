@@ -56,4 +56,4 @@ for tablet_info in tablet_infos:
             if found_identifier_match:
                 break
 
-    assert len(tablet_info["matches"]) == 1, "Must only match one config, Matches: `" + str(tablet_info["matches"]) + "`"
+    assert len(tablet_info["matches"]) == 1, "`" + tablet_info["filepath"] + "` Must match one config, matches " + str(len(tablet_info["matches"])) + " configs: `" + str(tablet_info["matches"]) + "`"
